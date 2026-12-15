@@ -46,7 +46,7 @@ The earlier papers (A1–A6) explore possible engineered resonance systems, whil
 
 Some AI reviews of the series are included in the Zenodo records (see the series list on A11).
 
-Note: the .md files in this repository are earlier versions. The current versions are on Zenodo (links above).
+Note: the .md files in this repository are reading copies of A7–A10, updated in December 2026. The PDFs on Zenodo are the versions of record (links above).
 
 ============================================================================
 
