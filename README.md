@@ -1,10 +1,10 @@
-# Gravity Resonance — A-Series (A1–A15)
+# Gravity Resonance — A-Series (A1–A17)
 
 
 Description:
-Interconnected theoretical papers on quantum gravity and vacuum structure, published 2025–2026 by "Gravity Resonance". The framework derives new geometric properties of ordinary rotating matter from standard formulas — Schwarzschild, Kerr, and de Broglie — without new assumptions. Key results include: the de Broglie–Schwarzschild borderline equality λ = Rₛ; the imaginary Kerr horizon in every common rotating body; the Mass Cancellation Theorem; a vacuum granule mass bracket of 10⁻⁵⁰ to 10⁻⁴³ kg read from the empirical 1–5 Hz noise floor; and nanoparticle resonator arrays for vacuum sensing and advanced propulsion. Independent search-stage analyses of four public datasets — LIGO O3, ARCADE 2, EDGES, and NANOGrav — found features consistent with the granule mass predictions across twenty-one orders of magnitude.
+Interconnected theoretical papers on quantum gravity and vacuum structure, published 2025–2026 by "Gravity Resonance". The framework applies standard formulas, Schwarzschild, Kerr and de Broglie, to ordinary rotating matter. Key results include: the de Broglie–Schwarzschild borderline equality λ = Rₛ; complex Kerr roots in most rotating bodies below stellar mass, whose modulus is the Kerr rotational length a = J/(Mc); the Mass Cancellation Theorem; a vacuum granule mass bracket of 10⁻⁵⁰ to 10⁻⁴³ kg read from the empirical 1–5 Hz noise floor; and ring arrays and nanoparticle resonators proposed for vacuum sensing and tests of collective force. Search-stage analyses of four public datasets (LIGO O3, ARCADE 2, EDGES and NANOGrav), carried out with AI models, found features that the granule mass range can accommodate; they are leads to test, not detections.
 
-Since 2026 the series develops the **Compton lock** (A11–A15): a superconducting ring that carries one Cooper pair per reduced Compton length of the pair, ħ/(2mₑc) = 1.93×10⁻¹³ m. Constants of nature fix the test point (I·R = 2ec, which is 96 nA for a 1-mm ring), and the papers design laboratory tests.
+Since 2026 the series develops the **Compton lock** (A11–A16): a superconducting ring that carries one Cooper pair per reduced Compton length of the pair, ħ/(2mₑc) = 1.93×10⁻¹³ m. Constants of nature fix the test point (I·R = 2ec, which is 96 nA for a 1-mm ring), and the papers design laboratory tests. A16 gives a periodic law for the ring current, with a period 2ec/R fixed in advance, and notes that a thin ring spun at Ω₁ = ħ/(2mₑR²) has the same Kerr parameter as a single electron. A17 proposes the same kind of fixed-period test in rotating superfluid helium.
 
 AI assessment documents are included alongside the primary papers. The series list with all DOIs is kept on the A11 record: https://doi.org/10.5281/zenodo.22825134
 
@@ -12,31 +12,37 @@ A1 — Toroid Models for Quantum-Gravitational Resonance via de Broglie–Schwar
 
 A2 — Soft-Matter Toroid for Quantum–Gravitational Resonance: Toward a Tabletop Realization of de Broglie–Schwarzschild Symmetry DOI: https://doi.org/10.5281/zenodo.17541111
 
-A3 — De Broglie–Kerr Ergosphere Resonance in Rotating Coherent Systems: Listening to the Horizon DOI: https://doi.org/10.5281/zenodo.17594466
+A3 — De Broglie–Kerr Ergosphere Resonance in Rotating Bodies: Listening to the Horizon DOI: https://doi.org/10.5281/zenodo.17594466
 
-A4 — Imaginary Kerr Horizon in Every Rotating Body Below One Solar Mass: A Universal Quantum-Gravity Boundary DOI: https://doi.org/10.5281/zenodo.17619733
+A4 — Complex Kerr Roots in Rotating Bodies Below One Solar Mass DOI: https://doi.org/10.5281/zenodo.17619733
 
-A5 — Quantum-Gravitational Double-Resonance Propulsion Rings: Spacecraft-Scale Architecture and Physical Basis DOI: https://doi.org/10.5281/zenodo.17634225
+A5 — Quantum-Gravitational Double-Resonance Ring Arrays: A Laboratory Test of Collective Force and Motion DOI: https://doi.org/10.5281/zenodo.17634225
 
-A6 — Hybrid van der Waals Graphene–Hydrogel–Mass-Seed Resonator for Asymmetric Mechanical Response and Electromechanical Output DOI: https://doi.org/10.5281/zenodo.17684823
+A6 — Hybrid van der Waals Graphene–Hydrogel–Mass-Seed Resonator for Asymmetric Mechanical Response and Electromechanical Output DOI: https://doi.org/10.5281/zenodo.17684822
 
-A7 — Imaginary Kerr Horizons in Ordinary Rotating Matter: A New Geometric Property and Its Possible Connection to the Universal 1–5 Hz Signal DOI: https://doi.org/10.5281/zenodo.17731384
+A7 — The Kerr Rotational Length in Ordinary Matter: A New Geometric Property and Its Possible Connection to the 1–5 Hz Hum DOI: https://doi.org/10.5281/zenodo.17731384
 
-A8 — Kerr Geometry and the Angular-Duality Wavelength: Mass Cancellation and Borderline Resonance from Nanoparticle to Galaxy https://doi.org/10.5281/zenodo.18006564
+A8 — Kerr Geometry and the Angular-Duality Wavelength: Mass Cancellation and Borderline Resonance from Nanoparticle to Galaxy DOI: https://doi.org/10.5281/zenodo.18006564
 
-A9 — The Quantum Vacuum Granule: Three Complementary Mass Scales from the 1–5 Hz Universal Hum https://doi.org/10.5281/zenodo.18888581
+A9 — The Quantum Vacuum Granule: Three Complementary Mass Scales from the 1–5 Hz Universal Hum DOI: https://doi.org/10.5281/zenodo.18888581
 
-A10 — The Vacuum-Granule Waves: A Test-First Synthesis of AI-Analyzed Results https://zenodo.org/records/20729725
+A10 — The Vacuum-Granule Waves: A Test-First Synthesis of AI-Analyzed Results DOI: https://doi.org/10.5281/zenodo.20729725
 
-A11 — The Compton Lock in a Superconducting Ring: Quantum circulation, Kerr geometry, and the case for a laboratory test https://doi.org/10.5281/zenodo.22825134
+A11 — The Compton Lock in a Superconducting Ring: Quantum circulation, Kerr geometry, and the case for a laboratory test DOI: https://doi.org/10.5281/zenodo.22825134
 
-A12 — The Proton-to-Planck Window: Proposed Rotational and Superconducting Tests of Quantum-Scale Matching https://doi.org/10.5281/zenodo.22844145
+A12 — The Proton-to-Planck Window: Proposed Rotational and Superconducting Tests of Quantum-Scale Matching DOI: https://doi.org/10.5281/zenodo.22844145
 
-A14 — One Cooper Pair per Compton Length: Does the vacuum field between superconducting rings change? A test from two rings to enclosures https://doi.org/10.5281/zenodo.23483233
+A14 — One Cooper Pair per Compton Length: Does the vacuum field between superconducting rings change? A test from two rings to enclosures DOI: https://doi.org/10.5281/zenodo.23483233
 
-A15 — Listening Where Waves Stay Silent: Bound states in the continuum, moving phases and quantum rotors as vacuum receivers tuned by the Compton lock https://doi.org/10.5281/zenodo.23857960
+A15 — Listening Where Waves Stay Silent: Bound states in the continuum, moving phases and quantum rotors as vacuum receivers tuned by the Compton lock DOI: https://doi.org/10.5281/zenodo.23857960
 
-The earlier papers (A1–A6) explore possible engineered resonance systems, while A7–A9 focus on deriving mass and geometric scales from observed phenomena and standard equations. A10 tests these predictions on public data. A11–A15 develop the Compton lock and its laboratory tests.
+A16 — The Compton Slide in Superconducting Rings: A periodic law for the ring current, with a period fixed by constants of nature DOI: https://doi.org/10.5281/zenodo.24220766
+
+A17 — Searching for a Ripple Set by Constants of Nature in Rotating Superfluid Helium DOI: https://doi.org/10.5281/zenodo.24412457
+
+A13 is a manuscript prepared for publication, available on request.
+
+The earlier papers (A1–A6) explore possible engineered resonance systems, while A7–A9 focus on deriving mass and geometric scales from observed phenomena and standard equations. A10 tests these predictions on public data. A11–A15 develop the Compton lock and its laboratory tests, A16 adds a periodic law for the rings, and A17 the same kind of law for rotating superfluid helium.
 
 Some AI reviews of the series are included in the Zenodo records (see the series list on A11).
 
@@ -101,7 +107,7 @@ Version 4 corrects explicit errors and adds an update section, as work in progre
 * A part of a body matched against the whole body
 * Rotation
 
-The work continues in A5, A11 and A12 (links above).
+The work continues in A3, A5, A11, A12 and A17 (links above).
 
 ---
 
@@ -122,7 +128,7 @@ The work continues in A5, A11 and A12 (links above).
 
 * Explore possible access to quantum–gravitational interaction **without exotic particles or speculative physics**  
 * Inspire new experimental directions using **structured mass–wave systems**  
-* Open avenues for speculative applications in **resonant energy systems, propulsion concepts, and black hole analogs**
+* Open avenues for speculative applications in **resonant energy systems and black hole analogs**
 
 ---
 
